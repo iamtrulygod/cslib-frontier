@@ -1583,6 +1583,7 @@ public import CslibFrontier.Computability.Complexity.Classes.Alternation.Space
 public import CslibFrontier.Crypto.Computational.Encryption.CCA
 public import CslibFrontier.Algorithms.PlantedClique.Final
 public import CslibFrontier.Crypto.Computational.SchnorrSignature.Security
+public import CslibFrontier.Computability.Complexity.Classes.EasyWitness.QuasiPoly.StructuredInstance
 public import CslibFrontier.Computability.Circuit.Frontier.Unconditional
 public import CslibFrontier.Computability.Complexity.Classes.CountingHierarchy.PrimeCofactor
 public import CslibFrontier.Computability.Circuit.InnerSize
@@ -5873,6 +5874,7 @@ public import CslibFrontier.DataStructure.FusionTree.WordRAM.Compress
 public import CslibFrontier.Computability.QueryComplexity.RelevantCoordinates
 public import CslibFrontier.Algorithms.WordRAM.Kruskal
 public import CslibFrontier.Computability.Complexity.Classes.PP
+public import CslibFrontier.Computability.Complexity.Classes.EasyWitness.QuasiPoly.EasyWitnessLemma
 public import CslibFrontier.Algorithms.WordRAM.MatrixMultiplication.Schonhage.BoxProduct.Width
 public import CslibFrontier.Foundations.BooleanAnalysis.SpectralSample
 public import CslibFrontier.Crypto.Protocols.UC.DistributedProtocol
@@ -6831,6 +6833,7 @@ public import CslibFrontier.Foundations.Combinatorics.SimpleGraph.Connectivity.E
 public import CslibFrontier.Foundations.Combinatorics.Sunflower.Pluck
 public import CslibFrontier.Computability.Circuit.Arithmetic.Separation.Uni.SpecU
 public import CslibFrontier.Crypto.Computational.MLDSA.RejNTTExhaustion
+public import CslibFrontier.Computability.Circuit.Boolean.SymAnd.ACC0.NQuasiPNotACC0
 public import CslibFrontier.Computability.Complexity.Problems.NCL.Planar.Embedding.Planarize
 public import CslibFrontier.Algorithms.WordRAM.TreeDecomposition.CSP.Model
 public import CslibFrontier.Computability.Circuit.Boolean.SymAnd
